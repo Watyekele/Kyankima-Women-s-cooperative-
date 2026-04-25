@@ -1,0 +1,109 @@
+<!doctype html>
+<html>
+  <head>
+    <title>FAQs</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Frequently Asked Questions</h1>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="health.html">Health Tips</a>
+      <a href="faqs.html">FAQs</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+      <div class="faq" onclick="toggle(this)">
+        <p><strong>1. Do you deliver?</strong></p>
+        <div class="answer">Yes, we deliver within Mukono and Kampala.</div>
+      </div>
+
+      <div class="faq" onclick="toggle(this)">
+        <p><strong>2. How can I order?</strong></p>
+        <div class="answer">You can call or use the contact form.</div>
+      </div>
+
+      <div class="faq" onclick="toggle(this)">
+        <p><strong>3. Are your products organic?</strong></p>
+        <div class="answer">Yes, most are grown naturally.</div>
+      </div>
+
+      <div class="faq" onclick="toggle(this)">
+        <p><strong>4. Do you accept mobile money?</strong></p>
+        <div class="answer">Yes, we accept MTN and Airtel Money.</div>
+      </div>
+
+      <div class="faq" onclick="toggle(this)">
+        <p><strong>5. Can I visit your location?</strong></p>
+        <div class="answer">Yes, we are located in Mukono District.</div>
+      </div>
+
+      <div class="faq" onclick="toggle(this)">
+        <p><strong>6. Do you sell in bulk?</strong></p>
+        <div class="answer">Yes, bulk orders are allowed.</div>
+      </div>
+
+      <div class="faq" onclick="toggle(this)">
+        <p><strong>7. How often are products available?</strong></p>
+        <div class="answer">Availability depends on the season.</div>
+      </div>
+
+      <div class="faq" onclick="toggle(this)">
+        <p><strong>8. Who makes the crafts?</strong></p>
+        <div class="answer">They are handmade by cooperative members.</div>
+      </div>
+
+      <div class="faq" onclick="toggle(this)">
+        <p><strong>9. Are prices fixed?</strong></p>
+        <div class="answer">Prices may change depending on supply.</div>
+      </div>
+
+      <div class="faq" onclick="toggle(this)">
+        <p><strong>10. Do you export products?</strong></p>
+        <div class="answer">Currently, we sell locally.</div>
+      </div>
+
+      <div class="faq" onclick="toggle(this)">
+        <p><strong>11. Can I join the cooperative?</strong></p>
+        <div class="answer">Contact us for membership details.</div>
+      </div>
+
+      <div class="faq" onclick="toggle(this)">
+        <p><strong>12. Do you offer training?</strong></p>
+        <div class="answer">Yes, sometimes we train members.</div>
+      </div>
+
+      <div class="faq" onclick="toggle(this)">
+        <p><strong>13. Are health tips free?</strong></p>
+        <div class="answer">Yes, they are shared freely.</div>
+      </div>
+
+      <div class="faq" onclick="toggle(this)">
+        <p><strong>14. How can I support you?</strong></p>
+        <div class="answer">You can buy products or share our website.</div>
+      </div>
+
+      <div class="faq" onclick="toggle(this)">
+        <p><strong>15. Do you work with NGOs?</strong></p>
+        <div class="answer">Yes, we collaborate when possible.</div>
+      </div>
+    </div>
+
+    <script>
+      function toggle(element) {
+        let answer = element.querySelector(".answer");
+        if (answer.style.display === "block") {
+          answer.style.display = "none";
+        } else {
+          answer.style.display = "block";
+        }
+      }
+    </script>
+  </body>
+</html>
